@@ -1,0 +1,21 @@
+=== Misteri Pesan Kakek ===
+
+Di sebuah loteng tua, kamu menemukan sebuah kotak kayu kecil. Di dalamnya terdapat 
+sebuah buku harian milik kakekmu yang merupakan seorang kriptografer amatir. 
+Di halaman terakhir, ada sebuah pesan terenkripsi dan catatan kecil:
+
+"Untuk cucuku tersayang, jika kamu menemukan pesan ini, berarti kamu telah mewarisi 
+kecintaanku pada kriptografi. Aku menyembunyikan sebuah pesan rahasia untukmu 
+dengan 4 lapisan pengamanan:
+
+1. Sandi yang membalikkan huruf (A↔N, B↔O, dst.)
+2. Sandi yang mengubah data biner menjadi teks (sering berakhiran '=')
+3. Sandi yang sama dengan lapis 1
+4. Sandi yang sama dengan lapis 2
+
+Selamat memecahkan misteri ini, cucuku! - Kakek"
+
+Pesan Terenkripsi:
+RTNJMk12T0dySjUwVlNBeUxhYnRJVEloTEtTbW96cTFwekhYSDFFVUhhZ1NEeHBrWjE5aExLU3NHMjV6cHdMMEszTDFLMHhtTUprc0FUY2xNelc2WjMwPQ==
+
+Bisakah kamu menemukan pesan rahasia dari Kakek?
